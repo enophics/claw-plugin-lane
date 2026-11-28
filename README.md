@@ -25,7 +25,7 @@ To configure the plugin manually or pass options, use the Git HTTPS URL as the p
 
 ```jsonc
 {
-  "$schema": "https://claw.ai/config.json",
+  "$schema": "https://claw.sc/config.json",
   "plugins": [
     {
       "package": "git+https://github.com/enophics/claw-plugin-lane.git",
